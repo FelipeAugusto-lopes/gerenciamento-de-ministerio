@@ -22,6 +22,7 @@ export type Database = {
           id: string
           username: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           created_at?: string
@@ -44,6 +45,7 @@ export type Database = {
           member_id: string
           ministry_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           member_id: string
@@ -79,6 +81,7 @@ export type Database = {
           phone: string | null
           unavailable_dates: string[] | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -102,6 +105,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           color_index?: number
           created_at?: string
@@ -125,6 +129,7 @@ export type Database = {
           read: boolean
           schedule_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -164,6 +169,7 @@ export type Database = {
           member_id: string
           schedule_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           member_id: string
@@ -200,6 +206,7 @@ export type Database = {
           shift: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date: string
